@@ -195,6 +195,8 @@ exclusively.
   so it stays correct when pages are served from a page cache.
 * Consent choices are now sent to Google immediately on sites using
   Google Tag Manager without gtag.js (gtag is exposed globally).
+* Sticky add-to-cart: the variation picker shows the name of each value
+  ("100 ml") instead of its identifier ("100-ml").
 
 = 0.9.2 =
 * The gear now only appears in the footer: on pages without a cart or
