@@ -25,6 +25,8 @@
   Google avant la page suivante (`gtag` restait local au script).
 - Démarrage robuste (même après `DOMContentLoaded`), clics délégués sur
   `document`, erreurs `gtag`/`dataLayer` isolées.
+- Panier flottant : le sélecteur de variation affiche le nom de chaque
+  valeur (« 100 ml ») au lieu de son identifiant (« 100-ml »).
 
 ## 0.9.2
 
