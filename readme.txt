@@ -182,6 +182,19 @@ exclusively.
   following the WordPress.org guidelines. Saved CSS moves to the additional CSS
   of WordPress; saved JavaScript is no longer added to the site and is shown in
   an admin notice so that it can be copied elsewhere.
+* Cookie banner: works when a cookie-banner blocker is active (NordVPN
+  Threat Protection, AdGuard, uBlock/Brave "Annoyances" lists...). The
+  script and stylesheet now have neutral file names; previously a blocked
+  script left the banner visible with buttons that did nothing.
+* The banner is now shown by its own script: if a blocker still removes
+  it, the banner stays hidden instead of being unusable.
+* Google Consent Mode V2 defaults are now printed inline in the page head
+  instead of a separate file, so a blocker can no longer prevent the
+  "denied" default from being set.
+* The banner state is read from the visitor's cookie in the browser,
+  so it stays correct when pages are served from a page cache.
+* Consent choices are now sent to Google immediately on sites using
+  Google Tag Manager without gtag.js (gtag is exposed globally).
 
 = 0.9.2 =
 * The gear now only appears in the footer: on pages without a cart or
@@ -298,7 +311,7 @@ exclusively.
 == Upgrade Notice ==
 
 = 0.9.3 =
-The Tools page of the Saito menu is removed: saved CSS moves to the additional CSS of WordPress, saved JavaScript is no longer added to the site.
+Fixes the cookie banner when visitors use a cookie-banner blocker, and keeps Consent Mode defaults set in that case. The Tools page of the Saito menu is removed: saved CSS moves to the additional CSS of WordPress, saved JavaScript is no longer added to the site.
 
 = 0.9.2 =
 The floating button is hidden outside the footer on pages without a cart or calendar icon.
