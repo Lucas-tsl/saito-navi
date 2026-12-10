@@ -52,7 +52,7 @@ Everything is configurable from the Back Office (**Navi** menu): colors,
 corner radius, button position, and for each module its own "Show on
 desktop" / "Show on mobile" setting.
 
-Sibling of [Navi for PrestaShop](https://github.com/Lucas-tsl/navi-prestashop)
+Sibling of [Navi for PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop)
 — same name, same spirit (one hub rather than independent widgets), two
 separate implementations adapted to each ecosystem.
 
