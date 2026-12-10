@@ -14,6 +14,9 @@ registre et communique avec le bouton central via un événement générique
 Sœur du module [Navi pour PrestaShop](https://github.com/Lucas-tsl/navi-prestashop)
 — même esprit, deux implémentations adaptées à chaque écosystème.
 
+📖 **Documentation, captures et essai en ligne : [lucas-troteseil.fr/saito/saito-navi](https://lucas-troteseil.fr/saito/saito-navi)**  
+📝 Article : [Navi : d'un correctif ponctuel à un hub d'engagement WordPress et PrestaShop](https://lucas-troteseil.fr/blog/navi-hub-engagement-wordpress-prestashop)
+
 ## Modules
 
 Réglages regroupés sur une seule page (Navi > Navi), un onglet par module —
