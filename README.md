@@ -11,7 +11,7 @@ registre et communique avec le bouton central via un événement générique
 > WordPress.org, minimum 5 lettres). Slug/text-domain/fonctions/classes
 > restent `navi`.
 
-Sœur du module [Navi pour PrestaShop](https://github.com/Lucas-tsl/navi-prestashop)
+Sœur du module [Navi pour PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop)
 — même esprit, deux implémentations adaptées à chaque écosystème.
 
 📖 **Documentation, captures et essai en ligne : [lucas-troteseil.fr/saito/saito-navi](https://lucas-troteseil.fr/saito/saito-navi)**  
