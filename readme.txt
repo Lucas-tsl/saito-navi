@@ -4,7 +4,7 @@ Tags: woocommerce, cookie consent, accessibility, sticky add to cart, stories
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.9.2
+Stable tag: 0.9.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -175,6 +175,14 @@ exclusively.
 
 == Changelog ==
 
+= 0.9.3 =
+* New look: the Saito icon and logo are now green.
+* The shared Saito menu lists Saito AI Disclosure.
+* The Tools page of the Saito menu (additional CSS and JavaScript) is removed,
+  following the WordPress.org guidelines. Saved CSS moves to the additional CSS
+  of WordPress; saved JavaScript is no longer added to the site and is shown in
+  an admin notice so that it can be copied elsewhere.
+
 = 0.9.2 =
 * The gear now only appears in the footer: on pages without a cart or
   calendar icon, the floating button stays hidden until the footer is in
@@ -288,6 +296,9 @@ exclusively.
   Accessibility modules.
 
 == Upgrade Notice ==
+
+= 0.9.3 =
+The Tools page of the Saito menu is removed: saved CSS moves to the additional CSS of WordPress, saved JavaScript is no longer added to the site.
 
 = 0.9.2 =
 The floating button is hidden outside the footer on pages without a cart or calendar icon.
