@@ -83,11 +83,21 @@
             }
         }
 
+        // Cases cochées d'après les cookies du visiteur, lus ici et non en PHP :
+        // une page en cache montrerait sinon les choix d'un autre visiteur.
+        function syncCheckboxes() {
+            const chkStats = document.getElementById("navi-cookie-chk-stats");
+            const chkMkt = document.getElementById("navi-cookie-chk-mkt");
+            if (chkStats) chkStats.checked = document.cookie.indexOf("navi_consent_stats=1") !== -1;
+            if (chkMkt) chkMkt.checked = document.cookie.indexOf("navi_consent_mkt=1") !== -1;
+        }
+
         function openModal(trigger) {
             const modal = getModal();
             const modalBox = getModalBox();
             if (!modal || !modalBox) return;
             lastFocusedElement = trigger || document.activeElement;
+            syncCheckboxes();
             function apply() {
                 modal.classList.add("navi-cookie-modal-overlay-open");
                 document.addEventListener("keydown", handleModalKeydown);

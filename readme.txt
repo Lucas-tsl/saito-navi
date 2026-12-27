@@ -191,8 +191,9 @@ exclusively.
 * Google Consent Mode V2 defaults are now printed inline in the page head
   instead of a separate file, so a blocker can no longer prevent the
   "denied" default from being set.
-* The banner state is read from the visitor's cookie in the browser,
-  so it stays correct when pages are served from a page cache.
+* The banner state and the preference checkboxes are read from the visitor's
+  cookies in the browser, so they stay correct when pages are served from a
+  page cache.
 * Consent choices are now sent to Google immediately on sites using
   Google Tag Manager without gtag.js (gtag is exposed globally).
 * Sticky add-to-cart: the variation picker shows the name of each value
