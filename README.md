@@ -110,17 +110,26 @@ procédure, invocable directement). Assemble sous le vrai nom de dossier du
 slug (`saito-navi`, pas `navi`), vérifie que le Text Domain y correspond,
 lance `wp plugin check` si la stack de dev locale tourne.
 
-Une fois le dépôt SVN attribué :
-
-```bash
-svn co https://plugins.svn.wordpress.org/saito-navi saito-navi-svn
-cp .wordpress-org/assets/*.png saito-navi-svn/assets/
-svn add saito-navi-svn/assets/*.png && svn commit -m "Assets"
-```
-
-Le code va dans `saito-navi-svn/trunk/` puis `saito-navi-svn/tags/<version>/`. Avant
-soumission : passer `readme.txt` au
+Avant soumission : passer `readme.txt` au
 [validateur officiel](https://wordpress.org/plugins/developers/readme-validator/).
+
+## Publier sur WordPress.org
+
+`.github/workflows/wordpress-org.yml` envoie la version dans le SVN
+(`trunk/`, `tags/<version>/` et les visuels de `.wordpress-org/assets/`) :
+
+1. Sur chaque pull request : Plugin Check et simulation, rien n'est envoyé.
+2. Une fusion ou un tag seul n'envoie rien.
+3. Release GitHub `v<version>` publiée depuis `main` : contrôle, puis attente
+   de l'accord dans l'environnement `wordpress-org`, puis envoi.
+
+Réglage à faire une fois, dans **Settings > Environments** : créer
+`wordpress-org`, cocher **Required reviewers**, y ajouter le secret
+`SVN_PASSWORD` (mot de passe SVN généré dans le profil WordPress.org). Sans
+relecteur obligatoire, l'envoi est refusé. Tant que le plugin n'a pas de dépôt
+SVN, le workflow n'envoie rien.
+
+Simulation en local, après `build-wporg-release.sh` : `./scripts/deploy-wporg.sh saito-navi`.
 
 ## Licence
 
