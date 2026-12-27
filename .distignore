@@ -21,3 +21,4 @@ scripts/
 docker-compose.yml
 tests/
 phpunit.xml.dist
+.phpunit.result.cache
