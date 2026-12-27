@@ -1,14 +1,6 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-// Lit et assainit une valeur de cookie ; retourne null si absente.
-function navi_cookie_cookie_value( $nom ) {
-    if ( ! isset( $_COOKIE[ $nom ] ) ) {
-        return null;
-    }
-    return sanitize_text_field( wp_unslash( $_COOKIE[ $nom ] ) );
-}
-
 // Injection du Google Consent Mode V2 (AVANT GTM, très important de garder ce
 // script tôt dans le <head>) : enqueue en priorité 1 sur wp_enqueue_scripts
 // avec in_footer=false, pour être imprimé avant tout hook wp_head par
@@ -131,14 +123,14 @@ function navi_cookie_afficher_banniere() {
                         <strong><?php esc_html_e( 'Statistiques (Google Analytics)', 'saito-navi' ); ?></strong>
                         <p class="navi-cookie-desc"><?php esc_html_e( "Pour mesurer l'audience de la boutique.", 'saito-navi' ); ?></p>
                     </label>
-                    <input type="checkbox" id="navi-cookie-chk-stats" <?php echo ( '1' === navi_cookie_cookie_value( 'navi_consent_stats' ) ) ? 'checked' : ''; ?>>
+                    <input type="checkbox" id="navi-cookie-chk-stats">
                 </div>
                 <div class="navi-cookie-type">
                     <label for="navi-cookie-chk-mkt">
                         <strong><?php esc_html_e( 'Marketing (Pixel Facebook, Google Ads)', 'saito-navi' ); ?></strong>
                         <p class="navi-cookie-desc"><?php esc_html_e( 'Pour afficher des publicités ciblées.', 'saito-navi' ); ?></p>
                     </label>
-                    <input type="checkbox" id="navi-cookie-chk-mkt" <?php echo ( '1' === navi_cookie_cookie_value( 'navi_consent_mkt' ) ) ? 'checked' : ''; ?>>
+                    <input type="checkbox" id="navi-cookie-chk-mkt">
                 </div>
                 <div class="navi-cookie-actions" style="margin-top: 20px;">
                     <button id="navi-cookie-btn-save-prefs" class="navi-cookie-btn navi-cookie-btn-accepter"><?php esc_html_e( 'Enregistrer mes choix', 'saito-navi' ); ?></button>

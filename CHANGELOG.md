@@ -23,6 +23,9 @@
 - `gtag` exposé globalement par le script Consent Mode : sur un site GTM
   sans gtag.js, la mise à jour du consentement n'était jamais envoyée à
   Google avant la page suivante (`gtag` restait local au script).
+- Fenêtre des préférences : les cases sont cochées dans le navigateur d'après
+  les cookies du visiteur. Avec un cache de page, elles pouvaient montrer les
+  choix d'un autre visiteur.
 - Démarrage robuste (même après `DOMContentLoaded`), clics délégués sur
   `document`, erreurs `gtag`/`dataLayer` isolées.
 - Panier flottant : le sélecteur de variation affiche le nom de chaque
