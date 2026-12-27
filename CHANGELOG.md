@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.3
+
+- Icône et logo Saito en vert.
+- Menu Saito commun 1.6.0 : la page Outils (CSS et JavaScript additionnels)
+  est retirée, à la demande de WordPress.org. Le CSS déjà saisi passe dans le
+  CSS additionnel de WordPress ; le JavaScript n'est plus ajouté au site, un
+  avis l'affiche pour qu'il soit recopié ailleurs.
+
 ## 0.9.2
 
 - L'engrenage n'apparaît plus que dans le pied de page : sur les pages sans
