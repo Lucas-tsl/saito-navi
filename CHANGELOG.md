@@ -1,5 +1,9 @@
 # Changelog
 
+## Non publié
+
+- Nouvelle identité Saito : logo, icône et bannière. Menu Saito commun 1.6.1.
+
 ## 0.9.3
 
 - Icône et logo Saito en vert.
