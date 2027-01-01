@@ -4,7 +4,7 @@ Tags: woocommerce, cookie consent, accessibility, sticky add to cart, stories
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.9.3
+Stable tag: 0.9.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -174,6 +174,9 @@ exclusively.
     page.
 
 == Changelog ==
+
+= 0.9.4 =
+* New Saito look: new logo, new menu icon, and green accents in the Saito dashboard.
 
 = 0.9.3 =
 * New look: the Saito icon and logo are now green.

@@ -1,6 +1,6 @@
 # Changelog
 
-## Non publié
+## 0.9.4
 
 - Nouvelle identité Saito : logo, icône et bannière. Menu Saito commun 1.6.1.
 
