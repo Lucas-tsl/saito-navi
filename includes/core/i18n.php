@@ -5,8 +5,9 @@ if ( ! defined( 'ABSPATH' ) ) exit;
  * Traduction du plugin pilotée par la langue active détectée via WPML (qui
  * gère lui-même l'URL, quel que soit son format configuré : sous-dossier,
  * sous-domaine ou paramètre), avec repli sur la locale WordPress si WPML est
- * absent — sans dépendre d'un fichier .mo compilé ni d'un plugin de
- * traduction supplémentaire (Loco Translate, etc.). Un réglage explicite
+ * absent (celle du profil de l'utilisateur dans l'administration) — sans
+ * dépendre d'un fichier .mo compilé ni d'un plugin de traduction
+ * supplémentaire (Loco Translate, etc.). Un réglage explicite
  * (Navi > Navi > Langue du plugin) permet de forcer une langue quelle que
  * soit cette détection automatique — voir navi_available_languages().
  *
@@ -26,7 +27,7 @@ function navi_current_language() {
             return $lang;
         }
     }
-    return substr( get_locale(), 0, 2 );
+    return substr( determine_locale(), 0, 2 );
 }
 
 // Valeur brute du réglage (Navi > Navi > Langue du plugin) : 'auto', ou un
@@ -80,7 +81,8 @@ function navi_translate_strings( $translated, $original, $domain ) {
  * esc_html__()/esc_html_e()/esc_attr__()/esc_attr_e() du domaine 'saito-navi'
  * dans le code (vérifiable par un grep sur ", 'saito-navi' )"). À compléter à
  * chaque nouvelle chaîne ajoutée ailleurs dans le plugin, sous peine de
- * mélange de langues dans le BO/front pour les sites en anglais.
+ * mélange de langues dans le BO/front pour les sites en anglais. Les textes
+ * du menu Saito commun sont traduits à part (includes/saito-hub/i18n.php).
  */
 function navi_dictionary_en() {
     return array(
@@ -180,36 +182,6 @@ function navi_dictionary_en() {
         'Navi : WooCommerce est inactif. Les modules "Panier automatique" et "Stories" ne fonctionneront pas tant que WooCommerce ne sera pas réactivé.' => 'Navi: WooCommerce is inactive. The "Automatic cart" and "Stories" modules will not work until WooCommerce is reactivated.',
         'Sélecteur CSS de la vignette de variation' => 'Variation swatch CSS selector',
         'Pour le menu de teintes du panier flottant, quand le plugin WCBoost Variation Swatches n\'est pas utilisé. Renseignez un sélecteur CSS ciblant le conteneur de chaque option de variation sur votre thème, avec {value} à la place de la valeur de l\'attribut (ex. "#{value}" si l\'identifiant de cet élément correspond à la valeur, comme "15ml"). Une image à l\'intérieur de ce conteneur est utilisée en priorité, sinon sa couleur de fond. Laisser vide si votre thème n\'a pas de vignette par variation.' => 'For the shade menu of the floating cart, when the WCBoost Variation Swatches plugin is not used. Enter a CSS selector targeting the container of each variation option in your theme, with {value} in place of the attribute value (e.g. "#{value}" if that element\'s ID matches the value, such as "15ml"). An image inside this container is used first, otherwise its background color. Leave empty if your theme has no swatch per variation.',
-
-        // Menu Saito commun (includes/saito-hub/hub.php).
-        'Bouton flottant : consentement cookies (Google Consent Mode V2), panier flottant, accessibilité et stories produit.' => 'Floating button: cookie consent (Google Consent Mode V2), floating cart, accessibility and product stories.',
-        'Questions/réponses sur les articles, pages, produits et catégories de produits, avec schéma FAQPage.' => 'Questions and answers on posts, pages, products and product categories, with FAQPage schema.',
-        'Calendrier de l\'Avent (ou tout calendrier à cases) relié aux produits et codes promo WooCommerce.' => 'Advent calendar (or any calendar with doors) linked to WooCommerce products and coupons.',
-        'Carte des points de vente avec recherche, fiches magasin indexables, import CSV et synchronisation Google Sheets.' => 'Store map with search, indexable store pages, CSV import and Google Sheets sync.',
-        'Swatches image, couleur ou icône pour les variations WooCommerce, prix à l\'unité et badge de rupture de stock.' => 'Image, color or icon swatches for WooCommerce variations, unit price and out of stock badge.',
-        'Mini-panier WooCommerce : barre de livraison gratuite, produits recommandés et boutons personnalisés.' => 'WooCommerce mini-cart: free shipping bar, recommended products and custom buttons.',
-        'Mentions « généré ou modifié par IA » sur les articles, pages, produits et images.' => '"AI-generated or modified" notices on posts, pages, products and images.',
-        'Tableau de bord' => 'Dashboard',
-        'Documentation' => 'Documentation',
-        'Les plugins Saito installés sur ce site, et ceux qui peuvent l\'être.' => 'The Saito plugins installed on this site, and those that can be.',
-        'Actif — version %s' => 'Active — version %s',
-        'Non installé ou inactif' => 'Not installed or inactive',
-        'Réglages' => 'Settings',
-        'Voir sur WordPress.org' => 'View on WordPress.org',
-        'Saito : le CSS additionnel de l\'ancienne page Saito > Outils a été déplacé dans le CSS additionnel de WordPress (Apparence > Personnaliser > CSS additionnel, ou Éditeur > Styles).' => 'Saito: the additional CSS from the former Saito > Tools page has been moved to the WordPress additional CSS (Appearance > Customize > Additional CSS, or Editor > Styles).',
-        'Saito : le JavaScript additionnel n\'est plus ajouté à votre site.' => 'Saito: the additional JavaScript is no longer added to your site.',
-        'La page Saito > Outils a été retirée : les règles de WordPress.org n\'autorisent plus les plugins à enregistrer du code libre. Recopiez ce code là où vous gérez vos scripts (thème enfant, Google Tag Manager, extension dédiée), puis supprimez-le d\'ici.' => 'The Saito > Tools page has been removed: WordPress.org rules no longer allow plugins to store arbitrary code. Copy this code to wherever you manage your scripts (child theme, Google Tag Manager, dedicated plugin), then delete it from here.',
-        'Ancien JavaScript additionnel' => 'Former additional JavaScript',
-        'Je l\'ai recopié : le supprimer' => 'I have copied it: delete it',
-        'Action non autorisée.' => 'Action not allowed.',
-        'Plugin' => 'Plugin',
-        'Code source' => 'Source code',
-        'Notion' => 'Notion',
-        'WordPress.org' => 'WordPress.org',
-        'Actif sur ce site' => 'Active on this site',
-        'Non installé' => 'Not installed',
-        'Site de documentation' => 'Documentation site',
-        'Page du plugin' => 'Plugin page',
 
         // Bannière cookies (mise à jour BO modernisé).
         "Bannière RGPD conforme au Google Consent Mode V2. À chaque choix du visiteur, si %1\$s est défini sur le site, le plugin appelle %2\$s ; il pousse aussi un événement %3\$s dans le dataLayer à chaque changement. Dans GTM : activez le Consent Mode (état par défaut refusé), et utilisez cet événement comme déclencheur personnalisé pour vos propres balises conditionnées au consentement." => "GDPR banner, compliant with Google Consent Mode V2. On every visitor choice, if %1\$s is defined on the site, the plugin calls %2\$s; it also pushes a %3\$s event to the dataLayer on every change. In GTM: enable Consent Mode (default state denied), and use this event as a custom trigger for your own tags gated on consent.",
