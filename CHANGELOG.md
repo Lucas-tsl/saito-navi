@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.5
+
+- Tous les textes du plugin sont disponibles en anglais, selon la langue du
+  site ou du compte. Menu Saito commun 1.6.3, en anglais lui aussi.
+- Compatible avec jQuery 4 (`$.trim()` remplacé).
+
 ## 0.9.4
 
 - Nouvelle identité Saito : logo, icône et bannière. Menu Saito commun 1.6.1.
