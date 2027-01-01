@@ -202,7 +202,7 @@
      function createStickyBar() {
          const stickyHTML = `
              <div class="navi-sticky-bar" id="navi-sticky-bar" tabindex="-1">
-                 <button type="button" class="navi-sticky-panel-close" aria-label="Fermer">✕</button>
+                 <button type="button" class="navi-sticky-panel-close" aria-label="${escapeHtml(stickyI18n.closeLabel || 'Fermer')}">✕</button>
                  <div class="navi-sticky-panel-scroll">
                      <div class="navi-sticky-content">
                          <!-- Grille (pas d'imbrication en flex) : seule façon
