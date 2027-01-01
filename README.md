@@ -1,3 +1,5 @@
+![Saito Navi](.wordpress-org/assets/banner-1544x500.png)
+
 # Navi (Saito Navi)
 
 Plugin WordPress/WooCommerce : un seul bouton flottant (icône engrenage)
