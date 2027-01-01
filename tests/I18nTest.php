@@ -39,7 +39,9 @@ final class I18nTest extends TestCase {
         $files = array( $root . '/navi.php' );
         $tree  = new RecursiveIteratorIterator( new RecursiveDirectoryIterator( $root . '/includes', FilesystemIterator::SKIP_DOTS ) );
         foreach ( $tree as $file ) {
-            if ( 'php' === $file->getExtension() ) {
+            // Menu Saito commun : traduit et testé dans le dépôt saito-hub.
+            $is_hub = false !== strpos( str_replace( '\\', '/', $file->getPathname() ), '/includes/saito-hub/' );
+            if ( 'php' === $file->getExtension() && ! $is_hub ) {
                 $files[] = $file->getPathname();
             }
         }
