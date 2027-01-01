@@ -415,7 +415,7 @@
              const $option = $attributeSelect.find('option').filter(function() {
                  return this.value === value;
              }).first();
-             const label = $option.length ? $.trim($option.text()) : '';
+             const label = $option.length ? $option.text().trim() : '';
              return label || value;
          }
 
