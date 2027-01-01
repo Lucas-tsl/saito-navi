@@ -35,6 +35,7 @@ function navi_sticky_enqueue_assets() {
             'addedText'           => __( 'Ajouté', 'saito-navi' ),
             'outOfStockText'      => navi_sticky_text( 'navi_sticky_text_out_of_stock', __( 'Rupture de stock', 'saito-navi' ) ),
             'chooseVariationText' => __( 'Choisir une option', 'saito-navi' ),
+            'closeLabel'          => __( 'Fermer', 'saito-navi' ),
         )
     );
 
