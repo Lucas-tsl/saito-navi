@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.6
+
+- Plugin page: more precise tags and description, to make the plugin easier to find. No change in how it works.
+
 ## 0.9.5
 
 - Tous les textes du plugin sont disponibles en anglais, selon la langue du

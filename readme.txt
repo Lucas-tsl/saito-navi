@@ -1,10 +1,10 @@
 === Saito Navi ===
 Contributors: lucastsl
-Tags: woocommerce, cookie consent, accessibility, sticky add to cart, stories
+Tags: a11y, accessibility toolbar, sticky add to cart, floating cart, product stories
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.9.5
+Stable tag: 0.9.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -35,6 +35,10 @@ behind **a single floating button** (gear icon, corner of the screen):
 * **Calendar** — opens a [Saito Calendar Event](https://wordpress.org/plugins/saito-calendar-event/)
   calendar (advent calendar, countdown) from the floating button, on every
   page that doesn't already show it. Requires Saito Calendar Event.
+
+In other words: an accessibility toolbar (a11y), a cookie banner, a
+floating cart with sticky add to cart, and product stories, without four
+separate buttons on the page.
 
 The floating button adapts to the page: on product pages it is a cart
 with a "+" that opens the sticky add-to-cart directly, on other pages a
@@ -174,6 +178,9 @@ exclusively.
     page.
 
 == Changelog ==
+
+= 0.9.6 =
+* Plugin page: more precise tags and description, to make the plugin easier to find. No change in how it works.
 
 = 0.9.5 =
 * All the texts of the plugin and of the shared Saito menu are now available in English, following the language of the site or of the user. Nothing changes on a French site.
