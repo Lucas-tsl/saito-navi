@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.8
+
+- Les textes du code passent en anglais, langue de départ des traductions de
+  WordPress.org. Le français reste intégré (`navi_dictionary_fr()`) : rien ne
+  change sur un site en français. Menu Saito commun 1.7.0.
+
 ## 0.9.7
 
 - Lien « Offrir un café » à côté du plugin sur l'écran Extensions. Menu Saito commun 1.6.4.

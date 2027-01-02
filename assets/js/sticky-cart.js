@@ -4,7 +4,7 @@
      const stickyI18n = window.naviStickyCartI18n || {
          addToCartText: 'Ajouter au panier - ',
          addingText: 'Ajout en cours...',
-         addedText: 'Ajouté',
+         addedText: 'Added',
          outOfStockText: 'Rupture de stock',
          chooseVariationText: 'Choisir une option'
      };
@@ -183,7 +183,7 @@
      // le champ de vision de l'utilisateur.
      function showAddedConfirmation($btn, originalText) {
          $btn.removeClass('loading').addClass('added').prop('disabled', false);
-         $btn.html('<span class="added-text">✓ ' + (stickyI18n.addedText || 'Ajouté') + '</span>');
+         $btn.html('<span class="added-text">✓ ' + (stickyI18n.addedText || 'Added') + '</span>');
          setTimeout(function() {
              $btn.removeClass('added');
              $btn.html(originalText);
@@ -202,7 +202,7 @@
      function createStickyBar() {
          const stickyHTML = `
              <div class="navi-sticky-bar" id="navi-sticky-bar" tabindex="-1">
-                 <button type="button" class="navi-sticky-panel-close" aria-label="${escapeHtml(stickyI18n.closeLabel || 'Fermer')}">✕</button>
+                 <button type="button" class="navi-sticky-panel-close" aria-label="${escapeHtml(stickyI18n.closeLabel || 'Close')}">✕</button>
                  <div class="navi-sticky-panel-scroll">
                      <div class="navi-sticky-content">
                          <!-- Grille (pas d'imbrication en flex) : seule façon

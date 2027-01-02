@@ -62,7 +62,7 @@ function navi_cookie_consent_mode_js() {
 add_shortcode( 'navi_cookie_preferences_link', 'navi_cookie_preferences_link_shortcode' );
 function navi_cookie_preferences_link_shortcode( $atts ) {
     $atts = shortcode_atts(
-        array( 'text' => __( 'Gérer les cookies', 'saito-navi' ) ),
+        array( 'text' => __( 'Manage cookies', 'saito-navi' ) ),
         $atts,
         'navi_cookie_preferences_link'
     );
@@ -91,50 +91,50 @@ function navi_cookie_afficher_banniere() {
              lieu de s'afficher avec des boutons inertes. */ ?>
     <div id="navi-cookie-banner" class="navi-cookie-banner" role="region" aria-labelledby="navi-cookie-banner-title">
         <?php if ( ! empty( $logo ) ) : ?><img src="<?php echo esc_url( $logo ); ?>" alt="<?php esc_attr_e( 'Logo', 'saito-navi' ); ?>" class="navi-cookie-logo" /><?php endif; ?>
-        <h3 class="navi-cookie-title" id="navi-cookie-banner-title"><?php esc_html_e( 'Gérer le consentement', 'saito-navi' ); ?></h3>
+        <h3 class="navi-cookie-title" id="navi-cookie-banner-title"><?php esc_html_e( 'Manage consent', 'saito-navi' ); ?></h3>
         <p class="navi-cookie-desc"><?php echo nl2br( esc_html( $texte ) ); ?></p>
         <div class="navi-cookie-links">
-            <a href="<?php echo esc_url( $url_politique ); ?>"><?php esc_html_e( 'Politique de confidentialité', 'saito-navi' ); ?></a> | <a href="<?php echo esc_url( $url_mentions ); ?>"><?php esc_html_e( 'Mentions légales', 'saito-navi' ); ?></a>
+            <a href="<?php echo esc_url( $url_politique ); ?>"><?php esc_html_e( 'Privacy policy', 'saito-navi' ); ?></a> | <a href="<?php echo esc_url( $url_mentions ); ?>"><?php esc_html_e( 'Legal notice', 'saito-navi' ); ?></a>
         </div>
         <?php /* "Tout Accepter" et "Tout Refuser" à même niveau, même poids visuel :
                  la CNIL exige une prééminence équivalente entre les deux (recommandations
                  2020). "Personnaliser" reste un choix possible mais secondaire. */ ?>
         <div class="navi-cookie-actions">
-            <button id="navi-cookie-btn-accepter" class="navi-cookie-btn navi-cookie-btn-accepter"><?php esc_html_e( 'Tout Accepter', 'saito-navi' ); ?></button>
-            <button id="navi-cookie-btn-refuser" class="navi-cookie-btn navi-cookie-btn-refuser"><?php esc_html_e( 'Tout Refuser', 'saito-navi' ); ?></button>
+            <button id="navi-cookie-btn-accepter" class="navi-cookie-btn navi-cookie-btn-accepter"><?php esc_html_e( 'Accept All', 'saito-navi' ); ?></button>
+            <button id="navi-cookie-btn-refuser" class="navi-cookie-btn navi-cookie-btn-refuser"><?php esc_html_e( 'Reject All', 'saito-navi' ); ?></button>
         </div>
-        <button id="navi-cookie-btn-prefs" class="navi-cookie-btn-link"><?php esc_html_e( 'Personnaliser mes choix', 'saito-navi' ); ?></button>
+        <button id="navi-cookie-btn-prefs" class="navi-cookie-btn-link"><?php esc_html_e( 'Customize my choices', 'saito-navi' ); ?></button>
     </div>
 
     <div id="navi-cookie-modal-overlay" class="navi-cookie-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="navi-cookie-modal-title" tabindex="-1">
         <div class="navi-cookie-modal" tabindex="-1">
-            <button type="button" class="navi-cookie-modal-close" aria-label="<?php esc_attr_e( 'Fermer', 'saito-navi' ); ?>">✕</button>
+            <button type="button" class="navi-cookie-modal-close" aria-label="<?php esc_attr_e( 'Close', 'saito-navi' ); ?>">✕</button>
             <div class="navi-cookie-modal-scroll">
-                <h3 class="navi-cookie-title" id="navi-cookie-modal-title"><?php esc_html_e( 'Préférences des cookies', 'saito-navi' ); ?></h3>
+                <h3 class="navi-cookie-title" id="navi-cookie-modal-title"><?php esc_html_e( 'Cookie preferences', 'saito-navi' ); ?></h3>
                 <div class="navi-cookie-type">
                     <label for="navi-cookie-chk-necessaires">
-                        <strong><?php esc_html_e( 'Strictement Nécessaires', 'saito-navi' ); ?></strong>
-                        <p class="navi-cookie-desc"><?php esc_html_e( 'Requis pour le site (panier, sécurité). Non désactivables.', 'saito-navi' ); ?></p>
+                        <strong><?php esc_html_e( 'Strictly Necessary', 'saito-navi' ); ?></strong>
+                        <p class="navi-cookie-desc"><?php esc_html_e( 'Required for the site (cart, security). Cannot be disabled.', 'saito-navi' ); ?></p>
                     </label>
                     <input type="checkbox" id="navi-cookie-chk-necessaires" checked disabled>
                 </div>
                 <div class="navi-cookie-type">
                     <label for="navi-cookie-chk-stats">
-                        <strong><?php esc_html_e( 'Statistiques (Google Analytics)', 'saito-navi' ); ?></strong>
-                        <p class="navi-cookie-desc"><?php esc_html_e( "Pour mesurer l'audience de la boutique.", 'saito-navi' ); ?></p>
+                        <strong><?php esc_html_e( 'Statistics (Google Analytics)', 'saito-navi' ); ?></strong>
+                        <p class="navi-cookie-desc"><?php esc_html_e( 'To measure the store\'s audience.', 'saito-navi' ); ?></p>
                     </label>
                     <input type="checkbox" id="navi-cookie-chk-stats">
                 </div>
                 <div class="navi-cookie-type">
                     <label for="navi-cookie-chk-mkt">
-                        <strong><?php esc_html_e( 'Marketing (Pixel Facebook, Google Ads)', 'saito-navi' ); ?></strong>
-                        <p class="navi-cookie-desc"><?php esc_html_e( 'Pour afficher des publicités ciblées.', 'saito-navi' ); ?></p>
+                        <strong><?php esc_html_e( 'Marketing (Facebook Pixel, Google Ads)', 'saito-navi' ); ?></strong>
+                        <p class="navi-cookie-desc"><?php esc_html_e( 'To display targeted ads.', 'saito-navi' ); ?></p>
                     </label>
                     <input type="checkbox" id="navi-cookie-chk-mkt">
                 </div>
                 <div class="navi-cookie-actions" style="margin-top: 20px;">
-                    <button id="navi-cookie-btn-save-prefs" class="navi-cookie-btn navi-cookie-btn-accepter"><?php esc_html_e( 'Enregistrer mes choix', 'saito-navi' ); ?></button>
-                    <button id="navi-cookie-btn-close-modal" class="navi-cookie-btn navi-cookie-btn-refuser"><?php esc_html_e( 'Annuler', 'saito-navi' ); ?></button>
+                    <button id="navi-cookie-btn-save-prefs" class="navi-cookie-btn navi-cookie-btn-accepter"><?php esc_html_e( 'Save my choices', 'saito-navi' ); ?></button>
+                    <button id="navi-cookie-btn-close-modal" class="navi-cookie-btn navi-cookie-btn-refuser"><?php esc_html_e( 'Cancel', 'saito-navi' ); ?></button>
                 </div>
             </div>
         </div>

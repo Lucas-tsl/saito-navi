@@ -53,12 +53,12 @@ function navi_render_welcome_card() {
     $dismiss_url = wp_nonce_url( add_query_arg( 'navi_dismiss_welcome', 1 ), 'navi_dismiss_welcome' );
     ?>
     <div class="navi-admin-card navi-admin-welcome">
-        <a href="<?php echo esc_url( $dismiss_url ); ?>" class="navi-admin-welcome-dismiss" aria-label="<?php esc_attr_e( 'Fermer', 'saito-navi' ); ?>">✕</a>
-        <h2><?php esc_html_e( 'Premiers pas avec Navi', 'saito-navi' ); ?></h2>
+        <a href="<?php echo esc_url( $dismiss_url ); ?>" class="navi-admin-welcome-dismiss" aria-label="<?php esc_attr_e( 'Close', 'saito-navi' ); ?>">✕</a>
+        <h2><?php esc_html_e( 'First steps with Navi', 'saito-navi' ); ?></h2>
         <ol>
-            <li><?php esc_html_e( 'Activez les modules dont vous avez besoin depuis leur propre onglet ci-dessus.', 'saito-navi' ); ?></li>
-            <li><?php esc_html_e( "Adaptez les couleurs et les arrondis à votre identité visuelle dans la carte \"Apparence\" ci-dessous.", 'saito-navi' ); ?></li>
-            <li><?php esc_html_e( "Vérifiez la position du bouton flottant si un autre widget occupe déjà ce coin de l'écran.", 'saito-navi' ); ?></li>
+            <li><?php esc_html_e( 'Enable the modules you need from their own tab above.', 'saito-navi' ); ?></li>
+            <li><?php esc_html_e( 'Adjust colors and corner radius to your brand in the "Appearance" card below.', 'saito-navi' ); ?></li>
+            <li><?php esc_html_e( 'Check the floating button position if another widget already occupies that corner of the screen.', 'saito-navi' ); ?></li>
         </ol>
     </div>
     <?php

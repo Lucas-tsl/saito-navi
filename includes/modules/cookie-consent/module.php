@@ -8,7 +8,7 @@ define( 'NAVI_COOKIE_CONSENT_VERSION', '1' );
 
 // Texte de bannière par défaut, partagé entre l'écran de réglages et l'affichage public
 function navi_cookie_texte_par_defaut() {
-    return __( "Nous utilisons des cookies pour assurer le bon fonctionnement du site, analyser notre trafic et personnaliser nos publicités. Vous pouvez choisir vos préférences ci-dessous.", 'saito-navi' );
+    return __( 'We use cookies to ensure the site works properly, analyze our traffic, and personalize our ads. You can choose your preferences below.', 'saito-navi' );
 }
 
 // Pas de logo imposé par le plugin : à défaut d'une URL explicite dans
@@ -44,9 +44,9 @@ function navi_cookie_logo_url() {
 // 'texts', Navi_Module_Registry::register()).
 function navi_cookie_module_texts() {
     return array(
-        'label'       => __( 'Consentement cookies', 'saito-navi' ),
+        'label'       => __( 'Cookie consent', 'saito-navi' ),
         'short_label' => __( 'Cookies', 'saito-navi' ),
-        'description' => __( 'Bannière RGPD et Google Consent Mode V2, connectée au DataLayer GTM.', 'saito-navi' ),
+        'description' => __( 'GDPR banner and Google Consent Mode V2, connected to the GTM DataLayer.', 'saito-navi' ),
     );
 }
 
@@ -92,7 +92,7 @@ if ( Navi_Module_Registry::is_active( 'cookie-consent' ) ) {
             'naviCookieConfig',
             array(
                 'consentVersion' => NAVI_COOKIE_CONSENT_VERSION,
-                'savedText'      => __( 'Préférences enregistrées', 'saito-navi' ),
+                'savedText'      => __( 'Preferences saved', 'saito-navi' ),
             )
         );
     }

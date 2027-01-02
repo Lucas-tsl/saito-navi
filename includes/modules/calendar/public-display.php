@@ -22,8 +22,8 @@ function navi_calendar_render_panel() {
         return;
     }
     ?>
-    <div id="navi-calendar-panel" class="navi-calendar-panel" tabindex="-1" role="dialog" aria-label="<?php esc_attr_e( 'Calendrier', 'saito-navi' ); ?>">
-        <button type="button" class="navi-calendar-close" aria-label="<?php esc_attr_e( 'Fermer', 'saito-navi' ); ?>">✕</button>
+    <div id="navi-calendar-panel" class="navi-calendar-panel" tabindex="-1" role="dialog" aria-label="<?php esc_attr_e( 'Calendar', 'saito-navi' ); ?>">
+        <button type="button" class="navi-calendar-close" aria-label="<?php esc_attr_e( 'Close', 'saito-navi' ); ?>">✕</button>
         <div class="navi-calendar-scroll">
             <?php echo $markup; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML du calendrier, déjà échappé par Saito Calendar Event. ?>
         </div>

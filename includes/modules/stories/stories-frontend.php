@@ -25,9 +25,9 @@ function navi_stories_enqueue_assets() {
         'navi-stories-js',
         'naviStoriesI18n',
         array(
-            'closeLabel' => __( 'Fermer', 'saito-navi' ),
-            'prevLabel'  => __( 'Story précédente', 'saito-navi' ),
-            'nextLabel'  => __( 'Story suivante', 'saito-navi' ),
+            'closeLabel' => __( 'Close', 'saito-navi' ),
+            'prevLabel'  => __( 'Previous story', 'saito-navi' ),
+            'nextLabel'  => __( 'Next story', 'saito-navi' ),
         )
     );
 

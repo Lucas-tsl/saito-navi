@@ -5,9 +5,9 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 // 'texts', Navi_Module_Registry::register()).
 function navi_calendar_module_texts() {
     return array(
-        'label'       => __( 'Calendrier', 'saito-navi' ),
-        'short_label' => __( 'Calendrier', 'saito-navi' ),
-        'description' => __( 'Ouvre un calendrier Saito Calendar Event (calendrier de l\'Avent, compte à rebours) dans le bouton flottant, sur toutes les pages.', 'saito-navi' ),
+        'label'       => __( 'Calendar', 'saito-navi' ),
+        'short_label' => __( 'Calendar', 'saito-navi' ),
+        'description' => __( 'Opens a Saito Calendar Event calendar (advent calendar, countdown) in the floating button, on every page.', 'saito-navi' ),
     );
 }
 

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Saito Navi
  * Description: Floating engagement hub for WordPress/WooCommerce: cookie consent (Google Consent Mode V2), sticky add-to-cart on the product page, accessibility (language, text size, contrast, cursor, underlined links), all driven from a single button.
- * Version: 0.9.7
+ * Version: 0.9.8
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Troteseil Lucas
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'NAVI_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'NAVI_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
-define( 'NAVI_VERSION', '0.9.7' );
+define( 'NAVI_VERSION', '0.9.8' );
 
 // Pas d'appel à load_plugin_textdomain() : discouraged depuis WP 4.6 pour
 // les plugins hébergés sur WordPress.org, qui chargent automatiquement les
@@ -40,7 +40,7 @@ function navi_notice_woocommerce_manquant() {
     }
     ?>
     <div class="notice notice-warning">
-        <p><?php esc_html_e( 'Navi : WooCommerce est inactif. Les modules "Panier automatique" et "Stories" ne fonctionneront pas tant que WooCommerce ne sera pas réactivé.', 'saito-navi' ); ?></p>
+        <p><?php esc_html_e( 'Navi: WooCommerce is inactive. The "Automatic cart" and "Stories" modules will not work until WooCommerce is reactivated.', 'saito-navi' ); ?></p>
     </div>
     <?php
 }

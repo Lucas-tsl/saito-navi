@@ -135,7 +135,7 @@
         closeBtn.type = 'button';
         closeBtn.className = 'navi-fab-menu-close';
         closeBtn.style.setProperty('--navi-index', String(items.length));
-        closeBtn.setAttribute('aria-label', config.closeLabel || 'Fermer');
+        closeBtn.setAttribute('aria-label', config.closeLabel || 'Close');
         closeBtn.textContent = '✕';
         closeBtn.addEventListener('click', function () {
             forceClose();

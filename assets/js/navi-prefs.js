@@ -168,7 +168,7 @@
         function showSavedToast() {
             const savedText = (typeof naviCookieConfig !== "undefined" && naviCookieConfig.savedText)
                 ? naviCookieConfig.savedText
-                : "Préférences enregistrées";
+                : "Preferences saved";
             const toast = document.createElement("div");
             toast.className = "navi-cookie-toast";
             toast.setAttribute("role", "status");

@@ -68,7 +68,7 @@ function saito_hub_catalog() {
 	$catalog = array(
 		'navi'           => array(
 			'name'        => 'Saito Navi',
-			'description' => __( 'Bouton flottant : consentement cookies (Google Consent Mode V2), panier flottant, accessibilité et stories produit.', 'saito-navi' ),
+			'description' => __( 'Floating button: cookie consent (Google Consent Mode V2), floating cart, accessibility and product stories.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-navi',
 			'docs'        => 'https://lucas-tsl.github.io/saito-navi/',
 			'notion'      => 'https://www.notion.so/3ff1a86510698123ae10fa7ebb485a6f',
@@ -76,7 +76,7 @@ function saito_hub_catalog() {
 		),
 		'faq'            => array(
 			'name'        => 'Saito FAQ',
-			'description' => __( 'Questions/réponses sur les articles, pages, produits et catégories de produits, avec schéma FAQPage.', 'saito-navi' ),
+			'description' => __( 'Questions and answers on posts, pages, products and product categories, with FAQPage schema.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-faq',
 			'docs'        => 'https://lucas-tsl.github.io/saito-faq/',
 			'notion'      => 'https://rectangular-tiara-ce3.notion.site/Navi-FAQ-Documentation-3c61e90fa69a81df9caad08c42242bf7',
@@ -84,7 +84,7 @@ function saito_hub_catalog() {
 		),
 		'calendar-event' => array(
 			'name'        => 'Saito Calendar Event',
-			'description' => __( 'Calendrier de l\'Avent (ou tout calendrier à cases) relié aux produits et codes promo WooCommerce.', 'saito-navi' ),
+			'description' => __( 'Advent calendar (or any calendar with doors) linked to WooCommerce products and coupons.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-calendar-event',
 			'docs'        => '',
 			'notion'      => 'https://www.notion.so/3ff1a8651069815eadd6ec0d4d518d1d',
@@ -92,7 +92,7 @@ function saito_hub_catalog() {
 		),
 		'store-locator'  => array(
 			'name'        => 'Saito Store Locator',
-			'description' => __( 'Carte des points de vente avec recherche, fiches magasin indexables, import CSV et synchronisation Google Sheets.', 'saito-navi' ),
+			'description' => __( 'Store map with search, indexable store pages, CSV import and Google Sheets sync.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-store-locator',
 			'docs'        => '',
 			'notion'      => 'https://www.notion.so/3ff1a86510698181bb3ec3c787c94fb2',
@@ -100,7 +100,7 @@ function saito_hub_catalog() {
 		),
 		'swatches'       => array(
 			'name'        => 'Saito Swatches',
-			'description' => __( 'Swatches image, couleur ou icône pour les variations WooCommerce, prix à l\'unité et badge de rupture de stock.', 'saito-navi' ),
+			'description' => __( 'Image, color or icon swatches for WooCommerce variations, unit price and out of stock badge.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-swatches',
 			'docs'        => '',
 			'notion'      => '',
@@ -108,7 +108,7 @@ function saito_hub_catalog() {
 		),
 		'mini-cart'      => array(
 			'name'        => 'Saito Mini Cart',
-			'description' => __( 'Mini-panier WooCommerce : barre de livraison gratuite, produits recommandés et boutons personnalisés.', 'saito-navi' ),
+			'description' => __( 'WooCommerce mini-cart: free shipping bar, recommended products and custom buttons.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-mini-cart',
 			'docs'        => '',
 			'notion'      => '',
@@ -116,7 +116,7 @@ function saito_hub_catalog() {
 		),
 		'ai-disclosure'  => array(
 			'name'        => 'Saito AI Disclosure',
-			'description' => __( 'Mentions « généré ou modifié par IA » sur les articles, pages, produits et images.', 'saito-navi' ),
+			'description' => __( '"AI-generated or modified" notices on posts, pages, products and images.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-ai-disclosure',
 			'docs'        => '',
 			'notion'      => '',
@@ -124,7 +124,7 @@ function saito_hub_catalog() {
 		),
 		'try-on'         => array(
 			'name'        => 'Saito Try-On',
-			'description' => __( 'Essayage du maquillage sur son propre visage, à la caméra ou sur une photo, puis ajout au panier WooCommerce.', 'saito-navi' ),
+			'description' => __( 'Try makeup on your own face, live on camera or on a photo, then add it to the WooCommerce cart.', 'saito-navi' ),
 			'github'      => 'https://github.com/Lucas-tsl/saito-try-on',
 			'docs'        => '',
 			'notion'      => '',
@@ -150,7 +150,7 @@ add_action( 'admin_menu', 'saito_hub_register_menu', 9 );
  */
 function saito_hub_register_menu() {
 	add_menu_page( 'Saito', 'Saito', 'manage_options', SAITO_HUB_MENU, 'saito_hub_render_dashboard', saito_hub_url( 'assets/menu-icon.png' ), 58 );
-	add_submenu_page( SAITO_HUB_MENU, __( 'Tableau de bord', 'saito-navi' ), __( 'Tableau de bord', 'saito-navi' ), 'manage_options', SAITO_HUB_MENU, 'saito_hub_render_dashboard' );
+	add_submenu_page( SAITO_HUB_MENU, __( 'Dashboard', 'saito-navi' ), __( 'Dashboard', 'saito-navi' ), 'manage_options', SAITO_HUB_MENU, 'saito_hub_render_dashboard' );
 }
 
 add_action( 'admin_menu', 'saito_hub_register_menu_tail', 99 );
@@ -247,7 +247,7 @@ function saito_hub_support_link( $links, $file ) {
 	if ( '.' === $folder || ! is_plugin_active( $file ) || ! is_file( WP_PLUGIN_DIR . '/' . $folder . '/includes/saito-hub/load.php' ) ) {
 		return $links;
 	}
-	$link = sprintf( '<a href="%1$s" target="_blank" rel="noopener noreferrer">%2$s</a>', esc_url( SAITO_HUB_SUPPORT_URL ), esc_html__( 'Offrir un café', 'saito-navi' ) );
+	$link = sprintf( '<a href="%1$s" target="_blank" rel="noopener noreferrer">%2$s</a>', esc_url( SAITO_HUB_SUPPORT_URL ), esc_html__( 'Buy me a coffee', 'saito-navi' ) );
 	return array_merge( array( 'saito-support' => $link ), $links );
 }
 
@@ -262,7 +262,7 @@ function saito_hub_render_dashboard() {
 	?>
 	<div class="wrap saito-hub">
 		<?php saito_hub_page_header( 'Saito' ); ?>
-		<p class="saito-hub-intro"><?php esc_html_e( 'Les plugins Saito installés sur ce site, et ceux qui peuvent l\'être.', 'saito-navi' ); ?></p>
+		<p class="saito-hub-intro"><?php esc_html_e( 'The Saito plugins installed on this site, and those that can be.', 'saito-navi' ); ?></p>
 		<div class="saito-hub-cards">
 			<?php foreach ( saito_hub_catalog() as $plugin ) : ?>
 				<?php $active = ! empty( $plugin['active'] ); ?>
@@ -272,18 +272,18 @@ function saito_hub_render_dashboard() {
 						<?php
 						if ( $active ) {
 							/* translators: %s: numéro de version. */
-							echo esc_html( sprintf( __( 'Actif — version %s', 'saito-navi' ), isset( $plugin['version'] ) ? $plugin['version'] : '?' ) );
+							echo esc_html( sprintf( __( 'Active — version %s', 'saito-navi' ), isset( $plugin['version'] ) ? $plugin['version'] : '?' ) );
 						} else {
-							esc_html_e( 'Non installé ou inactif', 'saito-navi' );
+							esc_html_e( 'Not installed or inactive', 'saito-navi' );
 						}
 						?>
 					</p>
 					<p><?php echo esc_html( $plugin['description'] ); ?></p>
 					<p class="saito-hub-actions">
 						<?php if ( $active && ! empty( $plugin['settings_url'] ) ) : ?>
-							<a class="button button-primary" href="<?php echo esc_url( $plugin['settings_url'] ); ?>"><?php esc_html_e( 'Réglages', 'saito-navi' ); ?></a>
+							<a class="button button-primary" href="<?php echo esc_url( $plugin['settings_url'] ); ?>"><?php esc_html_e( 'Settings', 'saito-navi' ); ?></a>
 						<?php elseif ( ! $active && ! empty( $plugin['wporg'] ) ) : ?>
-							<a class="button" href="<?php echo esc_url( $plugin['wporg'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Voir sur WordPress.org', 'saito-navi' ); ?></a>
+							<a class="button" href="<?php echo esc_url( $plugin['wporg'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'View on WordPress.org', 'saito-navi' ); ?></a>
 						<?php endif; ?>
 					</p>
 				</div>
@@ -334,7 +334,7 @@ function saito_hub_custom_code_notices() {
 		delete_transient( 'saito_hub_css_migrated' );
 		printf(
 			'<div class="notice notice-success is-dismissible"><p>%s</p></div>',
-			esc_html__( 'Saito : le CSS additionnel de l\'ancienne page Saito > Outils a été déplacé dans le CSS additionnel de WordPress (Apparence > Personnaliser > CSS additionnel, ou Éditeur > Styles).', 'saito-navi' )
+			esc_html__( 'Saito: the additional CSS from the former Saito > Tools page has been moved to the WordPress additional CSS (Appearance > Customize > Additional CSS, or Editor > Styles).', 'saito-navi' )
 		);
 	}
 	$js = trim( (string) get_option( SAITO_HUB_JS_OPTION, '' ) );
@@ -344,9 +344,9 @@ function saito_hub_custom_code_notices() {
 	$dismiss = wp_nonce_url( admin_url( 'admin-post.php?action=saito_hub_forget_js' ), 'saito_hub_forget_js' );
 	?>
 	<div class="notice notice-warning">
-		<p><strong><?php esc_html_e( 'Saito : le JavaScript additionnel n\'est plus ajouté à votre site.', 'saito-navi' ); ?></strong> <?php esc_html_e( 'La page Saito > Outils a été retirée : les règles de WordPress.org n\'autorisent plus les plugins à enregistrer du code libre. Recopiez ce code là où vous gérez vos scripts (thème enfant, Google Tag Manager, extension dédiée), puis supprimez-le d\'ici.', 'saito-navi' ); ?></p>
-		<p><textarea class="large-text code" rows="6" readonly aria-label="<?php esc_attr_e( 'Ancien JavaScript additionnel', 'saito-navi' ); ?>"><?php echo esc_textarea( $js ); ?></textarea></p>
-		<p><a class="button" href="<?php echo esc_url( $dismiss ); ?>"><?php esc_html_e( 'Je l\'ai recopié : le supprimer', 'saito-navi' ); ?></a></p>
+		<p><strong><?php esc_html_e( 'Saito: the additional JavaScript is no longer added to your site.', 'saito-navi' ); ?></strong> <?php esc_html_e( 'The Saito > Tools page has been removed: WordPress.org rules no longer allow plugins to store arbitrary code. Copy this code to wherever you manage your scripts (child theme, Google Tag Manager, dedicated plugin), then delete it from here.', 'saito-navi' ); ?></p>
+		<p><textarea class="large-text code" rows="6" readonly aria-label="<?php esc_attr_e( 'Former additional JavaScript', 'saito-navi' ); ?>"><?php echo esc_textarea( $js ); ?></textarea></p>
+		<p><a class="button" href="<?php echo esc_url( $dismiss ); ?>"><?php esc_html_e( 'I have copied it: delete it', 'saito-navi' ); ?></a></p>
 	</div>
 	<?php
 }
@@ -358,7 +358,7 @@ add_action( 'admin_post_saito_hub_forget_js', 'saito_hub_forget_js' );
 function saito_hub_forget_js() {
 	check_admin_referer( 'saito_hub_forget_js' );
 	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( esc_html__( 'Action non autorisée.', 'saito-navi' ) );
+		wp_die( esc_html__( 'Action not allowed.', 'saito-navi' ) );
 	}
 	delete_option( SAITO_HUB_JS_OPTION );
 	wp_safe_redirect( wp_get_referer() ? wp_get_referer() : admin_url() );
@@ -394,7 +394,7 @@ function saito_hub_render_docs() {
 			<thead>
 				<tr>
 					<th><?php esc_html_e( 'Plugin', 'saito-navi' ); ?></th>
-					<th><?php esc_html_e( 'Code source', 'saito-navi' ); ?></th>
+					<th><?php esc_html_e( 'Source code', 'saito-navi' ); ?></th>
 					<th><?php esc_html_e( 'Documentation', 'saito-navi' ); ?></th>
 					<th><?php esc_html_e( 'Notion', 'saito-navi' ); ?></th>
 					<th><?php esc_html_e( 'WordPress.org', 'saito-navi' ); ?></th>
@@ -403,11 +403,11 @@ function saito_hub_render_docs() {
 			<tbody>
 				<?php foreach ( saito_hub_catalog() as $plugin ) : ?>
 					<tr>
-						<td><strong><?php echo esc_html( $plugin['name'] ); ?></strong><br><span class="saito-hub-muted"><?php echo esc_html( ! empty( $plugin['active'] ) ? __( 'Actif sur ce site', 'saito-navi' ) : __( 'Non installé', 'saito-navi' ) ); ?></span></td>
+						<td><strong><?php echo esc_html( $plugin['name'] ); ?></strong><br><span class="saito-hub-muted"><?php echo esc_html( ! empty( $plugin['active'] ) ? __( 'Active on this site', 'saito-navi' ) : __( 'Not installed', 'saito-navi' ) ); ?></span></td>
 						<td><?php saito_hub_doc_link( $plugin['github'], 'GitHub' ); ?></td>
-						<td><?php saito_hub_doc_link( $plugin['docs'], __( 'Site de documentation', 'saito-navi' ) ); ?></td>
+						<td><?php saito_hub_doc_link( $plugin['docs'], __( 'Documentation site', 'saito-navi' ) ); ?></td>
 						<td><?php saito_hub_doc_link( $plugin['notion'], 'Notion' ); ?></td>
-						<td><?php saito_hub_doc_link( $plugin['wporg'], __( 'Page du plugin', 'saito-navi' ) ); ?></td>
+						<td><?php saito_hub_doc_link( $plugin['wporg'], __( 'Plugin page', 'saito-navi' ) ); ?></td>
 					</tr>
 				<?php endforeach; ?>
 			</tbody>

@@ -6,7 +6,7 @@
     // page finale.
     document.addEventListener('DOMContentLoaded', function () {
 
-    var config = window.naviStoriesI18n || { closeLabel: 'Fermer', prevLabel: 'Story précédente', nextLabel: 'Story suivante' };
+    var config = window.naviStoriesI18n || { closeLabel: 'Close', prevLabel: 'Previous story', nextLabel: 'Next story' };
 
     // Bulles rendues nativement par Navi (voir includes/modules/stories/public-display.php)
     // — ce script reste inerte tant qu'aucune bulle n'est présente sur la
