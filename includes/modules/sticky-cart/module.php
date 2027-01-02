@@ -5,9 +5,9 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 // 'texts', Navi_Module_Registry::register()).
 function navi_sticky_cart_module_texts() {
     return array(
-        'label'       => __( 'Ajout au panier', 'saito-navi' ),
-        'short_label' => __( 'Panier', 'saito-navi' ),
-        'description' => __( 'Panneau produit (image, variation, ajout au panier) ancré au bouton, qui suit l\'utilisateur sur les fiches produit.', 'saito-navi' ),
+        'label'       => __( 'Sticky add to cart', 'saito-navi' ),
+        'short_label' => __( 'Cart', 'saito-navi' ),
+        'description' => __( 'Product panel (image, variation, add to cart) anchored to the button, following the user across product pages.', 'saito-navi' ),
     );
 }
 

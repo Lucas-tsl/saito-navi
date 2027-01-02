@@ -43,43 +43,43 @@ function navi_sticky_render_settings_panel() {
         <?php navi_render_hash_preserving_referer_field(); ?>
         <div class="navi-admin-card">
             <p class="description">
-                <?php esc_html_e( 'Le panneau panier détecte automatiquement le prix, le nom et l\'image du produit sur la fiche produit, en essayant plusieurs emplacements courants (blocs Gutenberg, WooCommerce classique, quelques variantes de thèmes répandues). Si votre thème ne les affiche pas correctement, indiquez ici un sélecteur CSS précis : il sera essayé en priorité, avant la détection automatique. Laisser vide pour garder la détection automatique.', 'saito-navi' ); ?>
+                <?php esc_html_e( 'The cart panel automatically detects the product\'s price, name and image on the product page, trying several common locations (Gutenberg blocks, classic WooCommerce, a few common theme variants). If your theme does not display them correctly, specify a precise CSS selector here: it will be tried first, before automatic detection. Leave empty to keep automatic detection.', 'saito-navi' ); ?>
             </p>
             <table class="form-table">
                 <?php navi_render_module_active_field( 'sticky-cart' ); ?>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_sticky_selector_price"><?php esc_html_e( 'Sélecteur CSS du prix', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_sticky_selector_price"><?php esc_html_e( 'Price CSS selector', 'saito-navi' ); ?></label></th>
                     <td><input type="text" name="navi_sticky_selector_price" id="navi_sticky_selector_price" value="<?php echo esc_attr( get_option( 'navi_sticky_selector_price', '' ) ); ?>" class="regular-text" placeholder=".summary .price" /></td>
                 </tr>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_sticky_selector_name"><?php esc_html_e( 'Sélecteur CSS du nom du produit', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_sticky_selector_name"><?php esc_html_e( 'Product name CSS selector', 'saito-navi' ); ?></label></th>
                     <td><input type="text" name="navi_sticky_selector_name" id="navi_sticky_selector_name" value="<?php echo esc_attr( get_option( 'navi_sticky_selector_name', '' ) ); ?>" class="regular-text" placeholder="h1.product_title" /></td>
                 </tr>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_sticky_selector_image"><?php esc_html_e( 'Sélecteur CSS de l\'image du produit', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_sticky_selector_image"><?php esc_html_e( 'Product image CSS selector', 'saito-navi' ); ?></label></th>
                     <td><input type="text" name="navi_sticky_selector_image" id="navi_sticky_selector_image" value="<?php echo esc_attr( get_option( 'navi_sticky_selector_image', '' ) ); ?>" class="regular-text" placeholder=".woocommerce-product-gallery__image img" /></td>
                 </tr>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_sticky_selector_swatch"><?php esc_html_e( 'Sélecteur CSS de la vignette de variation', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_sticky_selector_swatch"><?php esc_html_e( 'Variation swatch CSS selector', 'saito-navi' ); ?></label></th>
                     <td>
                         <input type="text" name="navi_sticky_selector_swatch" id="navi_sticky_selector_swatch" value="<?php echo esc_attr( get_option( 'navi_sticky_selector_swatch', '' ) ); ?>" class="regular-text" placeholder="#{value}" />
                         <p class="description">
-                            <?php esc_html_e( 'Pour le menu de teintes du panier flottant, quand le plugin WCBoost Variation Swatches n\'est pas utilisé. Renseignez un sélecteur CSS ciblant le conteneur de chaque option de variation sur votre thème, avec {value} à la place de la valeur de l\'attribut (ex. "#{value}" si l\'identifiant de cet élément correspond à la valeur, comme "15ml"). Une image à l\'intérieur de ce conteneur est utilisée en priorité, sinon sa couleur de fond. Laisser vide si votre thème n\'a pas de vignette par variation.', 'saito-navi' ); ?>
+                            <?php esc_html_e( 'For the shade menu of the floating cart, when the WCBoost Variation Swatches plugin is not used. Enter a CSS selector targeting the container of each variation option in your theme, with {value} in place of the attribute value (e.g. "#{value}" if that element\'s ID matches the value, such as "15ml"). An image inside this container is used first, otherwise its background color. Leave empty if your theme has no swatch per variation.', 'saito-navi' ); ?>
                         </p>
                     </td>
                 </tr>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_sticky_text_add_to_cart"><?php esc_html_e( 'Texte du bouton d\'ajout au panier', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_sticky_text_add_to_cart"><?php esc_html_e( 'Add to cart button text', 'saito-navi' ); ?></label></th>
                     <td>
-                        <input type="text" name="navi_sticky_text_add_to_cart" id="navi_sticky_text_add_to_cart" value="<?php echo esc_attr( get_option( 'navi_sticky_text_add_to_cart', '' ) ); ?>" class="regular-text" placeholder="<?php esc_attr_e( 'Ajouter au panier', 'saito-navi' ); ?>" />
-                        <p class="description"><?php esc_html_e( 'Le prix est ajouté automatiquement après ce texte. Laisser vide pour le texte par défaut.', 'saito-navi' ); ?></p>
+                        <input type="text" name="navi_sticky_text_add_to_cart" id="navi_sticky_text_add_to_cart" value="<?php echo esc_attr( get_option( 'navi_sticky_text_add_to_cart', '' ) ); ?>" class="regular-text" placeholder="<?php esc_attr_e( 'Add to cart', 'saito-navi' ); ?>" />
+                        <p class="description"><?php esc_html_e( 'The price is added automatically after this text. Leave empty for the default text.', 'saito-navi' ); ?></p>
                     </td>
                 </tr>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_sticky_text_out_of_stock"><?php esc_html_e( 'Texte de rupture de stock', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_sticky_text_out_of_stock"><?php esc_html_e( 'Out of stock text', 'saito-navi' ); ?></label></th>
                     <td>
-                        <input type="text" name="navi_sticky_text_out_of_stock" id="navi_sticky_text_out_of_stock" value="<?php echo esc_attr( get_option( 'navi_sticky_text_out_of_stock', '' ) ); ?>" class="regular-text" placeholder="<?php esc_attr_e( 'Rupture de stock', 'saito-navi' ); ?>" />
-                        <p class="description"><?php esc_html_e( 'Affiché à la place du bouton quand le produit ou la variation choisie est épuisé. Laisser vide pour le texte par défaut.', 'saito-navi' ); ?></p>
+                        <input type="text" name="navi_sticky_text_out_of_stock" id="navi_sticky_text_out_of_stock" value="<?php echo esc_attr( get_option( 'navi_sticky_text_out_of_stock', '' ) ); ?>" class="regular-text" placeholder="<?php esc_attr_e( 'Out of stock', 'saito-navi' ); ?>" />
+                        <p class="description"><?php esc_html_e( 'Shown instead of the button when the product or the selected variation is out of stock. Leave empty for the default text.', 'saito-navi' ); ?></p>
                     </td>
                 </tr>
                 <?php navi_render_visibility_fields( 'sticky-cart' ); ?>

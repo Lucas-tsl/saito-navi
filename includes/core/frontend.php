@@ -77,8 +77,8 @@ function navi_enqueue_core_assets() {
         array(
             'id'              => 'top',
             'icon'            => '↑',
-            'label'           => __( 'Haut de page', 'saito-navi' ),
-            'shortLabel'      => __( 'Haut', 'saito-navi' ),
+            'label'           => __( 'Back to top', 'saito-navi' ),
+            'shortLabel'      => __( 'Top', 'saito-navi' ),
             'action'          => 'scroll-top',
             'condition'       => 'scroll',
             'scrollThreshold' => 50,
@@ -120,8 +120,8 @@ function navi_enqueue_core_assets() {
             'items'      => $items,
             'isProduct'  => $is_product,
             'mainIcon'   => navi_fab_main_icon( $is_product, $item_ids ),
-            'closeLabel' => __( 'Fermer', 'saito-navi' ),
-            'menuLabel'  => __( 'Ouvrir le menu', 'saito-navi' ),
+            'closeLabel' => __( 'Close', 'saito-navi' ),
+            'menuLabel'  => __( 'Open menu', 'saito-navi' ),
         )
     );
 }
@@ -162,7 +162,7 @@ define( 'NAVI_CALENDAR_SVG', '<svg viewBox="0 0 24 24" fill="none" stroke="curre
 add_action( 'wp_body_open', 'navi_render_skip_to_fab_link' );
 function navi_render_skip_to_fab_link() {
     ?>
-    <a href="#navi-fab-toggle" class="navi-skip-link"><?php esc_html_e( 'Aller aux réglages (accessibilité, cookies, panier)', 'saito-navi' ); ?></a>
+    <a href="#navi-fab-toggle" class="navi-skip-link"><?php esc_html_e( 'Go to settings (accessibility, cookies, cart)', 'saito-navi' ); ?></a>
     <?php
 }
 
@@ -174,7 +174,7 @@ function navi_render_fab_markup() {
     // injecté par assets/js/core.js), plutôt que de flotter indépendamment.
     ?>
     <div id="navi-fab" class="navi-fab" data-state="closed" data-icon="gear" data-position="<?php echo esc_attr( get_option( 'navi_fab_position', 'right' ) ); ?>">
-        <button type="button" id="navi-fab-toggle" class="navi-fab-toggle" aria-expanded="false" aria-label="<?php esc_attr_e( 'Ouvrir le menu', 'saito-navi' ); ?>">
+        <button type="button" id="navi-fab-toggle" class="navi-fab-toggle" aria-expanded="false" aria-label="<?php esc_attr_e( 'Open menu', 'saito-navi' ); ?>">
             <span class="navi-fab-gear" aria-hidden="true"><?php echo NAVI_GEAR_SVG; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- constante SVG interne, pas une entrée utilisateur. ?></span>
             <span class="navi-fab-main-icon" data-icon="cart" aria-hidden="true"><?php echo NAVI_CART_PLUS_SVG; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- constante SVG interne. ?></span>
             <span class="navi-fab-main-icon" data-icon="calendar" aria-hidden="true"><?php echo NAVI_CALENDAR_SVG; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- constante SVG interne. ?></span>

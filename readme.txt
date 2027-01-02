@@ -5,7 +5,7 @@ Tags: a11y, accessibility toolbar, sticky add to cart, floating cart, product st
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.9.7
+Stable tag: 0.9.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -126,8 +126,8 @@ available under Saito > Navi > Cart.
 
 Out of the box it reads colors from WCBoost Variation Swatches if that
 plugin is active. For any other theme or plugin displaying its own
-per-variation thumbnails (image or color), set the "Sélecteur CSS de la
-vignette de variation" field under Saito > Navi > Cart to a template such as
+per-variation thumbnails (image or color), set the "Variation swatch
+CSS selector" field under Saito > Navi > Cart to a template such as
 `#{value}` (with `{value}` replaced automatically by each variation's
 value) pointing at your theme's markup — an image found inside is used
 first, otherwise its background color.
@@ -152,7 +152,7 @@ By default they appear right after the product gallery. Use the
 content, a page builder, or a theme template) — add
 `id="123"` to target a specific product, or leave it empty to use the
 current product page. To avoid showing the bubbles twice, turn off
-"Afficher automatiquement" under Saito > Navi > Stories if you use the shortcode
+"Automatically display after the product gallery" under Saito > Navi > Stories if you use the shortcode
 exclusively.
 
 == Screenshots ==
@@ -179,6 +179,10 @@ exclusively.
     page.
 
 == Changelog ==
+
+= 0.9.8 =
+* The texts of the plugin are now written in English, so that it can be translated into any language on translate.wordpress.org. French is still built in: nothing changes on a French site.
+* On sites in another language without a translation yet, texts now appear in English instead of French.
 
 = 0.9.7 =
 * New "Buy me a coffee" link next to the plugin on the Plugins screen, for those who want to support its development.

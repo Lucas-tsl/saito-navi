@@ -30,12 +30,12 @@ function navi_sticky_enqueue_assets() {
         'navi-sticky-js',
         'naviStickyCartI18n',
         array(
-            'addToCartText'       => navi_sticky_text( 'navi_sticky_text_add_to_cart', __( 'Ajouter au panier - ', 'saito-navi' ), ' - ' ),
-            'addingText'          => __( 'Ajout en cours...', 'saito-navi' ),
-            'addedText'           => __( 'Ajouté', 'saito-navi' ),
-            'outOfStockText'      => navi_sticky_text( 'navi_sticky_text_out_of_stock', __( 'Rupture de stock', 'saito-navi' ) ),
-            'chooseVariationText' => __( 'Choisir une option', 'saito-navi' ),
-            'closeLabel'          => __( 'Fermer', 'saito-navi' ),
+            'addToCartText'       => navi_sticky_text( 'navi_sticky_text_add_to_cart', __( 'Add to cart - ', 'saito-navi' ), ' - ' ),
+            'addingText'          => __( 'Adding...', 'saito-navi' ),
+            'addedText'           => __( 'Added', 'saito-navi' ),
+            'outOfStockText'      => navi_sticky_text( 'navi_sticky_text_out_of_stock', __( 'Out of stock', 'saito-navi' ) ),
+            'chooseVariationText' => __( 'Choose an option', 'saito-navi' ),
+            'closeLabel'          => __( 'Close', 'saito-navi' ),
         )
     );
 

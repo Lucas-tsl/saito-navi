@@ -5,9 +5,9 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 // 'texts', Navi_Module_Registry::register()).
 function navi_accessibility_module_texts() {
     return array(
-        'label'       => __( 'Accessibilité', 'saito-navi' ),
-        'short_label' => __( 'Accessibilité', 'saito-navi' ),
-        'description' => __( 'Langue (via WPML, ou GTranslate si présent sur la page), taille du texte, contraste élevé, curseur agrandi et soulignage des liens.', 'saito-navi' ),
+        'label'       => __( 'Accessibility', 'saito-navi' ),
+        'short_label' => __( 'Accessibility', 'saito-navi' ),
+        'description' => __( 'Language (via WPML, or GTranslate if present on the page), text size, high contrast, enlarged cursor and underlined links.', 'saito-navi' ),
     );
 }
 

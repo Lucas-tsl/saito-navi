@@ -144,7 +144,7 @@ function navi_enqueue_admin_assets( $hook_suffix ) {
  */
 function navi_render_dashboard_page() {
     if ( ! navi_user_can_manage() ) {
-        wp_die( esc_html__( "Vous n'avez pas les permissions nécessaires pour accéder à cette page.", 'saito-navi' ) );
+        wp_die( esc_html__( 'You do not have sufficient permissions to access this page.', 'saito-navi' ) );
     }
     $modules = Navi_Module_Registry::all();
     ?>
@@ -152,7 +152,7 @@ function navi_render_dashboard_page() {
         <?php navi_admin_page_header( __( 'Navi', 'saito-navi' ) ); ?>
 
         <h2 class="nav-tab-wrapper" id="navi-main-tabs">
-            <a href="#general" class="nav-tab nav-tab-active" data-tab="general"><?php esc_html_e( 'Général', 'saito-navi' ); ?></a>
+            <a href="#general" class="nav-tab nav-tab-active" data-tab="general"><?php esc_html_e( 'General', 'saito-navi' ); ?></a>
             <?php foreach ( $modules as $id => $module ) : ?>
                 <a href="#<?php echo esc_attr( $id ); ?>" class="nav-tab" data-tab="<?php echo esc_attr( $id ); ?>"><?php echo esc_html( ! empty( $module['short_label'] ) ? $module['short_label'] : $module['label'] ); ?></a>
             <?php endforeach; ?>
@@ -165,22 +165,22 @@ function navi_render_dashboard_page() {
                 <?php navi_render_hash_preserving_referer_field(); ?>
 
                 <div class="navi-admin-card">
-                    <h2><?php esc_html_e( 'Position du bouton flottant', 'saito-navi' ); ?></h2>
+                    <h2><?php esc_html_e( 'Floating button position', 'saito-navi' ); ?></h2>
                     <p>
-                        <label for="navi_fab_position"><?php esc_html_e( "Coin de l'écran", 'saito-navi' ); ?></label><br />
+                        <label for="navi_fab_position"><?php esc_html_e( 'Screen corner', 'saito-navi' ); ?></label><br />
                         <select name="navi_fab_position" id="navi_fab_position">
-                            <option value="right" <?php selected( 'right', get_option( 'navi_fab_position', 'right' ) ); ?>><?php esc_html_e( 'Bas droite (par défaut)', 'saito-navi' ); ?></option>
-                            <option value="left" <?php selected( 'left', get_option( 'navi_fab_position', 'right' ) ); ?>><?php esc_html_e( 'Bas gauche', 'saito-navi' ); ?></option>
+                            <option value="right" <?php selected( 'right', get_option( 'navi_fab_position', 'right' ) ); ?>><?php esc_html_e( 'Bottom right (default)', 'saito-navi' ); ?></option>
+                            <option value="left" <?php selected( 'left', get_option( 'navi_fab_position', 'right' ) ); ?>><?php esc_html_e( 'Bottom left', 'saito-navi' ); ?></option>
                         </select>
                     </p>
-                    <p class="description"><?php esc_html_e( "À changer si un autre widget flottant (chat, WhatsApp...) occupe déjà le bas droite du site.", 'saito-navi' ); ?></p>
+                    <p class="description"><?php esc_html_e( 'Change this if another floating widget (chat, WhatsApp...) already occupies the bottom right of the site.', 'saito-navi' ); ?></p>
                 </div>
 
                 <div class="navi-admin-card">
-                    <h2><?php esc_html_e( 'Langue du plugin', 'saito-navi' ); ?></h2>
-                    <p class="description"><?php esc_html_e( "Par défaut, Navi suit la langue détectée automatiquement (WPML si actif, sinon la langue du site). Choisissez une langue ici pour l'imposer, quelle que soit cette détection.", 'saito-navi' ); ?></p>
+                    <h2><?php esc_html_e( 'Plugin language', 'saito-navi' ); ?></h2>
+                    <p class="description"><?php esc_html_e( 'By default, Navi follows the automatically detected language (WPML if active, otherwise the site\'s language). Choose a language here to force it, regardless of this detection.', 'saito-navi' ); ?></p>
                     <p>
-                        <label for="navi_language"><?php esc_html_e( 'Langue', 'saito-navi' ); ?></label><br />
+                        <label for="navi_language"><?php esc_html_e( 'Language', 'saito-navi' ); ?></label><br />
                         <select name="navi_language" id="navi_language">
                             <?php foreach ( navi_available_languages() as $code => $label ) : ?>
                                 <option value="<?php echo esc_attr( $code ); ?>" <?php selected( $code, navi_current_language_override() ); ?>><?php echo esc_html( $label ); ?></option>
@@ -190,29 +190,29 @@ function navi_render_dashboard_page() {
                 </div>
 
                 <div class="navi-admin-card">
-                    <h2><?php esc_html_e( 'Apparence', 'saito-navi' ); ?></h2>
-                    <p class="description"><?php esc_html_e( "Couleurs du bouton flottant et des panneaux (cookies, accessibilité), arrondis des boutons et de l'image produit (panier sticky) : à adapter à l'identité visuelle de ce site.", 'saito-navi' ); ?></p>
+                    <h2><?php esc_html_e( 'Appearance', 'saito-navi' ); ?></h2>
+                    <p class="description"><?php esc_html_e( 'Colors of the floating button and panels (cookies, accessibility), corner radius of buttons and the product image (sticky cart): adapt to this site\'s visual identity.', 'saito-navi' ); ?></p>
                     <table class="form-table">
                         <tr valign="top">
-                            <th scope="row"><label for="navi_color_ink"><?php esc_html_e( 'Couleur principale', 'saito-navi' ); ?></label></th>
+                            <th scope="row"><label for="navi_color_ink"><?php esc_html_e( 'Primary color', 'saito-navi' ); ?></label></th>
                             <td><input type="text" name="navi_color_ink" id="navi_color_ink" class="navi-color-picker" value="<?php echo esc_attr( navi_color_ink() ); ?>" data-default-color="#1a1a1a" /></td>
                         </tr>
                         <tr valign="top">
-                            <th scope="row"><label for="navi_color_ink_soft"><?php esc_html_e( 'Couleur secondaire', 'saito-navi' ); ?></label></th>
+                            <th scope="row"><label for="navi_color_ink_soft"><?php esc_html_e( 'Secondary color', 'saito-navi' ); ?></label></th>
                             <td><input type="text" name="navi_color_ink_soft" id="navi_color_ink_soft" class="navi-color-picker" value="<?php echo esc_attr( navi_color_ink_soft() ); ?>" data-default-color="#6b6b6b" /></td>
                         </tr>
                         <tr valign="top">
-                            <th scope="row"><label for="navi_radius_button"><?php esc_html_e( 'Arrondi des boutons (px)', 'saito-navi' ); ?></label></th>
+                            <th scope="row"><label for="navi_radius_button"><?php esc_html_e( 'Button corner radius (px)', 'saito-navi' ); ?></label></th>
                             <td>
                                 <input type="number" name="navi_radius_button" id="navi_radius_button" min="0" max="50" value="<?php echo esc_attr( navi_radius_button() ); ?>" class="small-text" /> px
-                                <p class="description"><?php esc_html_e( '0 = angles droits. Boutons concernés : bannière cookies, panier sticky.', 'saito-navi' ); ?></p>
+                                <p class="description"><?php esc_html_e( '0 = square corners. Affected buttons: cookie banner, sticky cart.', 'saito-navi' ); ?></p>
                             </td>
                         </tr>
                         <tr valign="top">
-                            <th scope="row"><label for="navi_radius_image"><?php esc_html_e( "Arrondi de l'image produit (px)", 'saito-navi' ); ?></label></th>
+                            <th scope="row"><label for="navi_radius_image"><?php esc_html_e( 'Product image corner radius (px)', 'saito-navi' ); ?></label></th>
                             <td>
                                 <input type="number" name="navi_radius_image" id="navi_radius_image" min="0" max="50" value="<?php echo esc_attr( navi_radius_image() ); ?>" class="small-text" /> px
-                                <p class="description"><?php esc_html_e( 'Miniature produit affichée dans le panier sticky.', 'saito-navi' ); ?></p>
+                                <p class="description"><?php esc_html_e( 'Product thumbnail shown in the sticky cart.', 'saito-navi' ); ?></p>
                             </td>
                         </tr>
                     </table>
@@ -227,7 +227,7 @@ function navi_render_dashboard_page() {
                 <?php if ( ! empty( $module['settings_panel_callback'] ) && is_callable( $module['settings_panel_callback'] ) ) : ?>
                     <?php call_user_func( $module['settings_panel_callback'] ); ?>
                 <?php else : ?>
-                    <p class="description"><?php esc_html_e( 'Bientôt disponible.', 'saito-navi' ); ?></p>
+                    <p class="description"><?php esc_html_e( 'Coming soon.', 'saito-navi' ); ?></p>
                 <?php endif; ?>
             </div>
         <?php endforeach; ?>

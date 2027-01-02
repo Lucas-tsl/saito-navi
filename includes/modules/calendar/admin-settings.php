@@ -17,9 +17,9 @@ function navi_calendar_render_settings_panel() {
         ?>
         <div class="navi-admin-card">
             <p class="description">
-                <?php esc_html_e( 'Ce module affiche un calendrier du plugin Saito Calendar Event dans le bouton flottant. Installez et activez Saito Calendar Event pour l\'utiliser.', 'saito-navi' ); ?>
+                <?php esc_html_e( 'This module shows a calendar from the Saito Calendar Event plugin in the floating button. Install and activate Saito Calendar Event to use it.', 'saito-navi' ); ?>
             </p>
-            <p><a class="button" href="<?php echo esc_url( admin_url( 'plugin-install.php?s=saito-calendar-event&tab=search&type=term' ) ); ?>"><?php esc_html_e( 'Installer Saito Calendar Event', 'saito-navi' ); ?></a></p>
+            <p><a class="button" href="<?php echo esc_url( admin_url( 'plugin-install.php?s=saito-calendar-event&tab=search&type=term' ) ); ?>"><?php esc_html_e( 'Install Saito Calendar Event', 'saito-navi' ); ?></a></p>
         </div>
         <?php
         return;
@@ -41,20 +41,20 @@ function navi_calendar_render_settings_panel() {
         <?php navi_render_hash_preserving_referer_field(); ?>
         <div class="navi-admin-card">
             <p class="description">
-                <?php esc_html_e( 'Quand ce module est actif, le bouton flottant prend une icône de calendrier qui ouvre directement le calendrier choisi ci-dessous, sur toutes les pages qui ne l\'affichent pas déjà (sauf les fiches produit). Dans le pied de page, il redevient l\'engrenage des réglages.', 'saito-navi' ); ?>
+                <?php esc_html_e( 'When this module is active, the floating button shows a calendar icon that directly opens the calendar chosen below, on every page that does not already show it (except product pages). In the footer, it turns back into the settings gear.', 'saito-navi' ); ?>
             </p>
             <table class="form-table">
                 <?php navi_render_module_active_field( 'calendar' ); ?>
                 <tr valign="top">
-                    <th scope="row"><label for="navi_calendar_id"><?php esc_html_e( 'Calendrier affiché', 'saito-navi' ); ?></label></th>
+                    <th scope="row"><label for="navi_calendar_id"><?php esc_html_e( 'Calendar shown', 'saito-navi' ); ?></label></th>
                     <td>
                         <select name="navi_calendar_id" id="navi_calendar_id">
-                            <option value="0" <?php selected( 0, $current ); ?>><?php esc_html_e( 'Le plus récent en cours d\'affichage', 'saito-navi' ); ?></option>
+                            <option value="0" <?php selected( 0, $current ); ?>><?php esc_html_e( 'Most recent currently displayed', 'saito-navi' ); ?></option>
                             <?php foreach ( $calendars as $calendar ) : ?>
                                 <option value="<?php echo esc_attr( $calendar->ID ); ?>" <?php selected( $calendar->ID, $current ); ?>><?php echo esc_html( $calendar->post_title ? $calendar->post_title : '#' . $calendar->ID ); ?></option>
                             <?php endforeach; ?>
                         </select>
-                        <p class="description"><?php esc_html_e( 'En dehors de sa période de publication (réglée dans le calendrier), l\'icône n\'apparaît pas.', 'saito-navi' ); ?></p>
+                        <p class="description"><?php esc_html_e( 'Outside its publication period (set in the calendar), the icon does not appear.', 'saito-navi' ); ?></p>
                     </td>
                 </tr>
                 <?php navi_render_visibility_fields( 'calendar' ); ?>

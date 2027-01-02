@@ -17,9 +17,9 @@ final class I18nTest extends TestCase {
     }
 
     // Toute chaîne du text-domain 'saito-navi' doit avoir une entrée dans le
-    // dictionnaire anglais, sinon elle reste en français sur un site en anglais.
-    public function test_every_string_has_an_english_translation() {
-        $dictionary = navi_dictionary_en();
+    // dictionnaire français, sinon elle reste en anglais sur un site en français.
+    public function test_every_string_has_a_french_translation() {
+        $dictionary = navi_dictionary_fr();
         $missing    = array();
         $checked    = 0;
         foreach ( $this->php_files() as $file ) {

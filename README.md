@@ -57,11 +57,12 @@ pour afficher son panneau dans `#navi-fab-detail`.
 ## Traduction
 
 Toutes les chaînes passent par `__()`/`_e()` (text-domain `navi`).
-`includes/core/i18n.php` intercepte le filtre `gettext` et traduit depuis
-un dictionnaire PHP embarqué (détection WPML sinon `get_locale()`, ou
+Les textes du code sont en anglais, la langue de départ des traductions de
+WordPress.org. `includes/core/i18n.php` intercepte le filtre `gettext` et fournit
+le français depuis un dictionnaire PHP embarqué (détection WPML sinon `get_locale()`, ou
 langue forcée manuellement dans Navi > Navi > Langue du plugin) — pas
-de fichier `.mo` à compiler. Ajouter une langue : dupliquer
-`navi_dictionary_en()` et l'ajouter à `$dictionaries`.
+de fichier `.mo` à compiler. Les autres langues se traduisent sur
+translate.wordpress.org, et ces traductions restent prioritaires.
 
 ## Développement
 

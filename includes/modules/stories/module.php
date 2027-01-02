@@ -10,7 +10,7 @@ function navi_stories_module_texts() {
     return array(
         'label'       => __( 'Stories', 'saito-navi' ),
         'short_label' => __( 'Stories', 'saito-navi' ),
-        'description' => __( 'Bulles vidéo "stories" sur la fiche produit, jusqu\'à 4 par produit (YouTube ou vidéo MP4 importée).', 'saito-navi' ),
+        'description' => __( 'Video "stories" bubbles on the product page, up to 4 per product (YouTube or uploaded MP4 video).', 'saito-navi' ),
     );
 }
 

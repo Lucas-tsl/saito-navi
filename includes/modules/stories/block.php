@@ -17,12 +17,13 @@ function navi_stories_register_block() {
         NAVI_VERSION,
         true
     );
+    wp_set_script_translations( 'navi-stories-block-editor', 'saito-navi' );
 
     register_block_type(
         'navi/stories',
         array(
             'title'           => __( 'Stories (Navi)', 'saito-navi' ),
-            'description'     => __( 'Bulles vidéo "stories" pour un produit WooCommerce.', 'saito-navi' ),
+            'description'     => __( 'Video "stories" bubbles for a WooCommerce product.', 'saito-navi' ),
             'category'        => 'woocommerce',
             'icon'            => 'video-alt3',
             'editor_script'   => 'navi-stories-block-editor',

@@ -84,11 +84,11 @@ function navi_stories_enqueue_media_library( $hook_suffix ) {
         'navi-admin-stories-product-tab-js',
         'naviStoryAdminData',
         array(
-            'labelConfigured'  => __( 'Configurée', 'saito-navi' ),
-            'labelEmpty'       => __( 'Vide', 'saito-navi' ),
-            'mediaTitle'       => __( 'Choisir une vidéo', 'saito-navi' ),
-            'mediaButton'      => __( 'Utiliser cette vidéo', 'saito-navi' ),
-            'labelInvalidType' => __( 'Seuls les fichiers .mp4 sont acceptés.', 'saito-navi' ),
+            'labelConfigured'  => __( 'Configured', 'saito-navi' ),
+            'labelEmpty'       => __( 'Empty', 'saito-navi' ),
+            'mediaTitle'       => __( 'Choose a video', 'saito-navi' ),
+            'mediaButton'      => __( 'Use this video', 'saito-navi' ),
+            'labelInvalidType' => __( 'Only .mp4 files are accepted.', 'saito-navi' ),
         )
     );
 }
@@ -125,7 +125,7 @@ function navi_stories_render_panel_content( $post ) {
     ?>
         <div class="options_group" style="padding: 12px 20px;">
             <p>
-                <?php esc_html_e( "Jusqu'à 4 stories par produit. Chaque story affiche une bulle vidéo cliquable sur la fiche produit. Collez une URL ou un identifiant YouTube pour un aperçu immédiat, ou choisissez une vidéo MP4 depuis la médiathèque.", 'saito-navi' ); ?>
+                <?php esc_html_e( 'Up to 4 stories per product. Each story shows a clickable video bubble on the product page. Paste a YouTube URL or ID for an instant preview, or choose an MP4 video from the media library.', 'saito-navi' ); ?>
             </p>
 
             <?php wp_nonce_field( 'navi_story_save_' . $post->ID, 'navi_story_nonce' ); ?>
@@ -138,7 +138,7 @@ function navi_stories_render_panel_content( $post ) {
                             <?php /* translators: %d: numéro de l'emplacement de story (1 à NAVI_STORY_LIMIT). */ ?>
                             <span class="navi-story-admin-card-title"><?php echo esc_html( sprintf( __( 'Story #%d', 'saito-navi' ), $index ) ); ?></span>
                             <span class="navi-story-admin-badge<?php echo $slot['youtube'] ? ' is-filled' : ''; ?>" id="navi-story-badge-<?php echo esc_attr( $index ); ?>">
-                                <?php echo $slot['youtube'] ? esc_html__( 'Configurée', 'saito-navi' ) : esc_html__( 'Vide', 'saito-navi' ); ?>
+                                <?php echo $slot['youtube'] ? esc_html__( 'Configured', 'saito-navi' ) : esc_html__( 'Empty', 'saito-navi' ); ?>
                             </span>
                         </div>
 
@@ -148,13 +148,13 @@ function navi_stories_render_panel_content( $post ) {
                             ?>
                             <img id="navi-story-admin-thumb-<?php echo esc_attr( $index ); ?>" src="<?php echo esc_url( $thumbnail ); ?>" alt="" style="<?php echo $thumbnail ? 'display:block;' : ''; ?>" />
                             <span class="navi-story-admin-placeholder" id="navi-story-admin-placeholder-<?php echo esc_attr( $index ); ?>" style="<?php echo $thumbnail ? 'display:none;' : ''; ?>">
-                                <?php esc_html_e( 'Aucune vidéo', 'saito-navi' ); ?>
+                                <?php esc_html_e( 'No video', 'saito-navi' ); ?>
                             </span>
                         </div>
 
                         <div class="navi-story-admin-body">
                             <div class="form-field">
-                                <label for="navi_story_youtube_<?php echo esc_attr( $index ); ?>"><?php esc_html_e( 'URL ou identifiant YouTube', 'saito-navi' ); ?></label>
+                                <label for="navi_story_youtube_<?php echo esc_attr( $index ); ?>"><?php esc_html_e( 'YouTube URL or ID', 'saito-navi' ); ?></label>
                                 <input type="text" class="navi-story-admin-youtube-input" style="width:100%;"
                                        id="navi_story_youtube_<?php echo esc_attr( $index ); ?>"
                                        name="navi_story_youtube_<?php echo esc_attr( $index ); ?>"
@@ -164,7 +164,7 @@ function navi_stories_render_panel_content( $post ) {
                             </div>
 
                             <div class="form-field">
-                                <label for="navi_story_label_<?php echo esc_attr( $index ); ?>"><?php esc_html_e( 'Libellé affiché', 'saito-navi' ); ?></label>
+                                <label for="navi_story_label_<?php echo esc_attr( $index ); ?>"><?php esc_html_e( 'Displayed label', 'saito-navi' ); ?></label>
                                 <input type="text" style="width:100%;"
                                        id="navi_story_label_<?php echo esc_attr( $index ); ?>"
                                        name="navi_story_label_<?php echo esc_attr( $index ); ?>"
@@ -172,26 +172,26 @@ function navi_stories_render_panel_content( $post ) {
                             </div>
 
                             <details>
-                                <summary><?php esc_html_e( 'Prévisualisation personnalisée (optionnel)', 'saito-navi' ); ?></summary>
+                                <summary><?php esc_html_e( 'Custom preview (optional)', 'saito-navi' ); ?></summary>
 
                                 <p class="description">
-                                    <?php esc_html_e( 'Sans vidéo de prévisualisation, la bulle affiche une image fixe (vignette YouTube). Pour une bulle animée (mini-vidéo en boucle, plus vivante), importez un court extrait MP4 ci-dessous.', 'saito-navi' ); ?>
+                                    <?php esc_html_e( 'Without a preview video, the bubble shows a still image (YouTube thumbnail). For an animated bubble (looping mini video, more lively), upload a short MP4 clip below.', 'saito-navi' ); ?>
                                 </p>
 
                                 <div class="form-field">
-                                    <label for="navi_story_preview_<?php echo esc_attr( $index ); ?>"><?php esc_html_e( 'URL de la vidéo de prévisualisation (MP4)', 'saito-navi' ); ?></label>
+                                    <label for="navi_story_preview_<?php echo esc_attr( $index ); ?>"><?php esc_html_e( 'Preview video URL (MP4)', 'saito-navi' ); ?></label>
                                     <input type="text" style="width:100%;"
                                            id="navi_story_preview_<?php echo esc_attr( $index ); ?>"
                                            name="navi_story_preview_<?php echo esc_attr( $index ); ?>"
                                            value="<?php echo esc_attr( $slot['preview'] ); ?>" />
-                                    <p class="description"><?php esc_html_e( 'Laisser vide pour utiliser la vignette YouTube par défaut.', 'saito-navi' ); ?></p>
+                                    <p class="description"><?php esc_html_e( 'Leave empty to use the default YouTube thumbnail.', 'saito-navi' ); ?></p>
                                 </div>
 
                                 <div class="form-field">
-                                    <label><?php esc_html_e( '...ou choisir depuis la médiathèque', 'saito-navi' ); ?></label>
+                                    <label><?php esc_html_e( '...or choose from the media library', 'saito-navi' ); ?></label>
                                     <p>
                                         <button type="button" class="button navi-story-admin-media-button" data-slot="<?php echo esc_attr( $index ); ?>">
-                                            <?php esc_html_e( 'Choisir une vidéo', 'saito-navi' ); ?>
+                                            <?php esc_html_e( 'Choose a video', 'saito-navi' ); ?>
                                         </button>
                                     </p>
                                     <p class="navi-story-admin-file-info" id="navi-story-admin-file-info-<?php echo esc_attr( $index ); ?>"></p>
