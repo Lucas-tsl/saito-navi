@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.7
+
+- Lien « Offrir un café » à côté du plugin sur l'écran Extensions. Menu Saito commun 1.6.4.
+
 ## 0.9.6
 
 - Plugin page: more precise tags and description, to make the plugin easier to find. No change in how it works.
